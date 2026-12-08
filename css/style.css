@@ -42,6 +42,18 @@ a {
   position: relative;
 }
 
+/* 메인 아래 특별혜택 이벤트 */
+.event-section {
+  width: 100%;
+  background: #172d43;
+}
+
+.event-section img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* PC에서도 모바일 화면처럼 가운데 고정 */
 @media (min-width: 391px) {
   .wrap {
