@@ -357,6 +357,57 @@ a {
     0 2px 5px rgba(0, 0, 0, 0.3);
 }
 
+/* 42평 한정 혜택 */
+.info-card-42 {
+  position: relative;
+}
+
+.info-card-42 .benefit-amount {
+  font-size: clamp(14px, calc(5vw - 2px), 17.5px);
+}
+
+.info-card-42 .limit-badge {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 5px 12px;
+  border: 1px solid #ffe29a;
+  border-radius: 20px;
+  background: linear-gradient(#e52d32, #b4101a);
+  box-shadow: 0 3px 9px rgba(50, 6, 0, 0.4);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+.info-card-42 .limit-badge::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  transform: translateX(-50%) rotate(45deg);
+  background: #b4101a;
+  border-right: inherit;
+  border-bottom: inherit;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .info-card-42 .limit-badge {
+    animation: limitBlink 1.2s ease-in-out infinite;
+  }
+}
+
+@keyframes limitBlink {
+  55%, 95% { color: #fff; }
+  75% { color: rgba(255, 255, 255, 0.25); }
+}
+
 /* ========================================
    하단 긴 박스 2개
 ======================================== */
